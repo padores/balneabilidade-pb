@@ -69,7 +69,7 @@ set_text(P[15], "Profa. Dra. Mariane Gavioli Bergamini Fernandes")
 tarefas = [
     ("Definição do problema, do escopo e dos ODS (6, 11 e 14)", "2 dias"),
     ("Levantamento das fontes de dados da SUDEMA e análise do formato dos boletins", "3 dias"),
-    ("Extração e conferência dos pontos de coleta do Relatório de Balneabilidade 13/2026", "3 dias"),
+    ("Extração e conferência dos pontos de coleta do Relatório de Balneabilidade 48/2026", "3 dias"),
     ("Levantamento de requisitos funcionais e não funcionais (incluindo acessibilidade)", "2 dias"),
     ("Projeto da interface (wireframe, UX e aplicação do Desenho Universal)", "3 dias"),
     ("Estruturação dos dados em JSON e criação do script de geração", "2 dias"),
@@ -101,8 +101,8 @@ set_text(P[22], "Cronograma sequencial:")
 # ---- Resultados esperados ---------------------------------------------------
 corpo = P[25]
 set_text(corpo, "Projeto: Balneabilidade PB, site informativo, acessível e responsivo que permite ao banhista consultar se cada ponto de coleta do "
-                "litoral paraibano está próprio ou impróprio para banho, com base nos relatórios oficiais da SUDEMA. O relatório 13/2026 "
-                "(coletas de 30/03 a 01/04/2026) traz 61 pontos nas praias de oito municípios, dos quais 58 próprios e 3 impróprios. "
+                "litoral paraibano está próprio ou impróprio para banho, com base nos relatórios oficiais da SUDEMA. O relatório 48/2026 "
+                "(coletas de 30/11 a 02/12/2026) traz 61 pontos nas praias de oito municípios, dos quais 59 próprios e 2 impróprios. "
                 "O site reúne busca por praia, filtro por município e por situação, resumo geral, explicação da regra dos 100 metros, canais de denúncia "
                 "da Ouvidoria da SUDEMA e um aviso automático quando os dados ficam desatualizados. Também oferece aumento do texto, alto contraste e "
                 "navegação por teclado, em linha com os princípios do Desenho Universal.")
@@ -113,7 +113,7 @@ c = add_after(b, "Código-fonte (GitHub): ", modelo=corpo)
 c.add_run("https://github.com/padores/balneabilidade-pb")
 e = add_after(c, "Site em funcionamento: ", modelo=corpo)
 e.add_run("https://padores.github.io/balneabilidade-pb/")
-f = add_after(e, "Fonte dos dados: SUDEMA, Relatório de Balneabilidade 13/2026 (arquivo PDF oficial), cujos pontos foram transcritos dos mapas e "
+f = add_after(e, "Fonte dos dados: SUDEMA, Relatório de Balneabilidade 48/2026 (arquivo PDF oficial), cujos pontos foram transcritos dos mapas e "
                  "conferidos um a um. O script gerar_dados.py regenera o arquivo de dados a cada novo boletim.", modelo=corpo)
 g = add_after(f, "2) Comprovação da aplicação na comunidade local (alternativa III – feedback e fluxo de acessos)", modelo=corpo, bold=True)
 h = add_after(g, "Público: banhistas, moradores e turistas dos municípios litorâneos da Paraíba. Forma de aplicação: remota, por link do site compartilhado "
@@ -145,7 +145,7 @@ refs = [
     "BRASIL. Ministério da Educação. Conselho Nacional de Educação. Câmara de Educação Superior. Resolução CNE/CES nº 7, de 18 de dezembro de 2018. "
     "Estabelece as Diretrizes para a Extensão na Educação Superior Brasileira. Brasília, DF, 2018.",
     "ORGANIZAÇÃO DAS NAÇÕES UNIDAS. Objetivos de Desenvolvimento Sustentável. Nova York: ONU, 2015.",
-    "PARAÍBA. Superintendência de Administração do Meio Ambiente (SUDEMA). Relatório de Balneabilidade 13/2026: período de amostragem 30/03/2026 a 01/04/2026. "
+    "PARAÍBA. Superintendência de Administração do Meio Ambiente (SUDEMA). Relatório de Balneabilidade 48/2026: período de amostragem 30/11/2026 a 02/12/2026. "
     "João Pessoa: SUDEMA, 2026. Disponível em: https://sudema.pb.gov.br/qualidade-do-ambiente/relatorios-de-balneabilidade/2026. Acesso em: 9 dez. 2026.",
     "",
 ]

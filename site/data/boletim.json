@@ -1,12 +1,11 @@
 {
  "boletim": {
-  "numero": "13/2026",
-  "amostragem_inicio": "2026-03-30",
-  "amostragem_fim": "2026-04-01",
-  "proximo_relatorio": "2026-04-10",
-  "fonte_nome": "SUDEMA – Relatório de Balneabilidade 13/2026",
-  "fonte_url": "https://sudema.pb.gov.br/qualidade-do-ambiente/relatorios-de-balneabilidade/2026",
-  "pontos_anunciados": 62
+  "numero": "48/2026",
+  "amostragem_inicio": "2026-11-30",
+  "amostragem_fim": "2026-12-02",
+  "proximo_relatorio": "2026-12-11",
+  "fonte_nome": "SUDEMA – Relatório de Balneabilidade 48/2026",
+  "fonte_url": "https://sudema.pb.gov.br/qualidade-do-ambiente/relatorios-de-balneabilidade/2026"
  },
  "ordem_municipios": [
   "Mataraca",
@@ -343,11 +342,11 @@
    "municipio": "João Pessoa",
    "praia": "Manaíra e Tambaú",
    "local": "Avenida Senador Ruy Carneiro",
-   "status": "impropria",
+   "status": "propria",
    "pagina_pdf": 19,
-   "lat": -7.1137,
-   "lon": -34.8313,
-   "posicao": "rua"
+   "lat": -7.1098,
+   "lon": -34.8258,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
@@ -433,7 +432,7 @@
    "municipio": "João Pessoa",
    "praia": "Penha",
    "local": "Avenida Praia dos Pescadores",
-   "status": "propria",
+   "status": "impropria",
    "pagina_pdf": 22,
    "lat": -7.169,
    "lon": -34.7959,
@@ -443,7 +442,7 @@
    "municipio": "João Pessoa",
    "praia": "Jacarapé e Sol",
    "local": "Rua Manoel Cândido Soares",
-   "status": "propria",
+   "status": "impropria",
    "pagina_pdf": 23,
    "lat": -7.1913,
    "lon": -34.7948,
@@ -453,7 +452,7 @@
    "municipio": "João Pessoa",
    "praia": "Jacarapé e Sol",
    "local": "Rua Francisca Edite Fernandes Moreira",
-   "status": "impropria",
+   "status": "propria",
    "pagina_pdf": 23,
    "lat": -7.1913,
    "lon": -34.7948,
@@ -573,11 +572,11 @@
    "municipio": "Pitimbú",
    "praia": "Pitimbú, Maceió e Guarita",
    "local": "Avenida Beira Mar (trecho norte)",
-   "status": "impropria",
+   "status": "propria",
    "pagina_pdf": 32,
-   "lat": -7.4828,
-   "lon": -34.8128,
-   "posicao": "rua"
+   "lat": -7.4743,
+   "lon": -34.8065,
+   "posicao": "praia"
   },
   {
    "municipio": "Pitimbú",

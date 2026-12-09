@@ -1,21 +1,20 @@
 """Gera site/data/boletim.json a partir da transcrição do Relatório de Balneabilidade
-SUDEMA nº 13/2026 (amostragem 30/03/2026 a 01/04/2026).
+SUDEMA nº 48/2026 (amostragem 30/11/2026 a 02/12/2026).
 
 Os pontos foram transcritos manualmente das páginas-mapa do PDF oficial
-(fonte/boletim13_2026.pdf). P = própria, I = imprópria.
+(fonte48/boletim48_2026.pdf). P = própria, I = imprópria.
 Para atualizar: edite BOLETIM e PAGINAS abaixo com o boletim mais recente e rode:
     python gerar_dados.py
 """
 import json, os
 
 BOLETIM = {
-    "numero": "13/2026",
-    "amostragem_inicio": "2026-03-30",
-    "amostragem_fim": "2026-04-01",
-    "proximo_relatorio": "2026-04-10",
-    "fonte_nome": "SUDEMA – Relatório de Balneabilidade 13/2026",
+    "numero": "48/2026",
+    "amostragem_inicio": "2026-11-30",
+    "amostragem_fim": "2026-12-02",
+    "proximo_relatorio": "2026-12-11",
+    "fonte_nome": "SUDEMA – Relatório de Balneabilidade 48/2026",
     "fonte_url": "https://sudema.pb.gov.br/qualidade-do-ambiente/relatorios-de-balneabilidade/2026",
-    "pontos_anunciados": 62,
 }
 
 # (página do PDF, município, praia(s), [(local do ponto, P/I), ...])
@@ -41,13 +40,13 @@ PAGINAS = [
     (18, "João Pessoa", "Bessa II", [("Rua Antônio Batista de Araújo", "P")]),
     (19, "João Pessoa", "Manaíra e Tambaú",
         [("Avenida João Maurício", "P"), ("Avenida Manoel Moraes", "P"), ("Rua Geraldo Costa", "P"),
-         ("Avenida Senador Ruy Carneiro", "I"), ("Rua José Augusto Trindade", "P")]),
+         ("Avenida Senador Ruy Carneiro", "P"), ("Rua José Augusto Trindade", "P")]),
     (20, "João Pessoa", "Cabo Branco",
         [("Avenida Monsenhor Odilon Coutinho", "P"), ("Avenida Cabo Branco (trecho norte)", "P"),
          ("Rua Áurea", "P"), ("Avenida Cabo Branco (trecho sul)", "P")]),
     (21, "João Pessoa", "Seixas", [("Rua do Pescadores", "P"), ("Rua das Jangadas", "P")]),
-    (22, "João Pessoa", "Penha", [("Rua Ver. Mario Torres de Andrade", "P"), ("Avenida Praia dos Pescadores", "P")]),
-    (23, "João Pessoa", "Jacarapé e Sol", [("Rua Manoel Cândido Soares", "P"), ("Rua Francisca Edite Fernandes Moreira", "I")]),
+    (22, "João Pessoa", "Penha", [("Rua Ver. Mario Torres de Andrade", "P"), ("Avenida Praia dos Pescadores", "I")]),
+    (23, "João Pessoa", "Jacarapé e Sol", [("Rua Manoel Cândido Soares", "I"), ("Rua Francisca Edite Fernandes Moreira", "P")]),
     (24, "João Pessoa", "Barra do Gramame", [("Rua Gutemberg de Souza", "P")]),
     (25, "Conde", "Amor e Jacumã", [("Acesso à Praia do Amor", "P"), ("Rua Dez de Janeiro Balneário", "P")]),
     (26, "Conde", "Carapibús e Tabatinga", [("Avenida Beira Mar", "P"), ("Avenida Tabatinga I", "P")]),
@@ -57,7 +56,7 @@ PAGINAS = [
     (30, "Pitimbú", "Bela", [("Avenida Oceano Atlântico", "P")]),
     (31, "Pitimbú", "Barra do Abiaí", [("Rio Abiaí", "P")]),
     (32, "Pitimbú", "Pitimbú, Maceió e Guarita",
-        [("Rua da Paz", "P"), ("Avenida Beira Mar (trecho norte)", "I"), ("Avenida Beira Mar (trecho sul)", "P")]),
+        [("Rua da Paz", "P"), ("Avenida Beira Mar (trecho norte)", "P"), ("Avenida Beira Mar (trecho sul)", "P")]),
     (33, "Pitimbú", "Azul/Santa Rita e Coqueiros", [("Avenida Antônio Tavares", "P"), ("Rua da Praia", "P")]),
     (34, "Pitimbú", "Ponta dos Coqueiros e Acaú/Pontinha", [("Rua Almirante Tamandaré", "P"), ("Rua Projetada 5", "P")]),
 ]
@@ -102,11 +101,9 @@ COORDS = {
     ("Pitimbú", "Azul/Santa Rita e Coqueiros"): (-7.5221, -34.8157),
     ("Pitimbú", "Ponta dos Coqueiros e Acaú/Pontinha"): (-7.5428, -34.8233),
 }
-# Ruas dos pontos impróprios localizadas no OpenStreetMap a menos de 1,5 km do trecho (posição por rua, ainda aproximada)
-COORDS_RUA = {
-    ("João Pessoa", "Avenida Senador Ruy Carneiro"): (-7.1137, -34.8313),
-    ("Pitimbú", "Avenida Beira Mar (trecho norte)"): (-7.4828, -34.8128),
-}
+# Ruas de pontos impróprios localizadas no OpenStreetMap a menos de 1,5 km do trecho (posição por rua, ainda aproximada).
+# Vazio neste boletim: os pontos impróprios usam a posição aproximada do trecho de praia.
+COORDS_RUA = {}
 
 pontos = []
 for pag, mun, praia, locais in PAGINAS:
@@ -129,4 +126,4 @@ with open(os.path.join(destino, "boletim.json"), "w", encoding="utf-8") as f:
     json.dump(dados, f, ensure_ascii=False, indent=1)
 
 imp = sum(p["status"] == "impropria" for p in pontos)
-print(f"{len(pontos)} pontos ({len(pontos) - imp} próprios, {imp} impróprios); anunciados: {BOLETIM['pontos_anunciados']}")
+print(f"{len(pontos)} pontos ({len(pontos) - imp} próprios, {imp} impróprios)")

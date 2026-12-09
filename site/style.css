@@ -1,10 +1,10 @@
 /* Balneabilidade PB — identidade: boletim de maré impresso (papel areia, tinta marinha, tipografia serifada) */
 :root {
-  --papel: #f5efe2; --papel2: #ece3d0; --tinta: #12232d; --suave: #4d5b63; --linha: #cfc3aa;
-  --mar: #0b5560; --mar-esc: #083e47; --foco: #a64b00;
-  --ok: #0b5560; --ok-bg: transparent;
-  --ruim: #b02a14; --ruim-bg: #f8dcd3;
-  --aviso-bg: #f6e3a8; --aviso-tx: #4a3500;
+  --papel: #ffffff; --papel2: #f2f2f2; --tinta: #0a0a0a; --suave: #4a4a4a; --linha: #d4d4d4;
+  --mar: #0a0a0a; --mar-esc: #0a0a0a; --foco: #c4161c;
+  --ok: #0a0a0a; --ok-bg: transparent;
+  --ruim: #c4161c; --ruim-bg: #fdecec;
+  --aviso-bg: #fdecec; --aviso-tx: #5c0b0b;
   --base: 18px;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
   --sans: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
@@ -20,7 +20,7 @@ html { font-size: var(--base); }
 body { margin: 0; background: var(--papel); color: var(--tinta); font-family: var(--sans); line-height: 1.6; }
 .container { width: min(1040px, 100% - 2.4rem); margin-inline: auto; }
 a { color: var(--mar-esc); text-underline-offset: .2em; text-decoration-thickness: 1px; }
-a:hover { text-decoration-thickness: 2px; }
+a:hover { text-decoration-thickness: 2px; color: var(--ruim); }
 body.contraste a { color: #8fd0ff; }
 :focus-visible { outline: 3px solid var(--foco); outline-offset: 3px; }
 .pular { position: absolute; left: -999px; top: 0; background: var(--tinta); color: var(--papel); padding: .6rem 1rem; z-index: 10; }
@@ -39,7 +39,7 @@ body.contraste a { color: #8fd0ff; }
 /* Abertura */
 .abertura { padding: 3.2rem 0 2rem; display: grid; grid-template-columns: 1.35fr 1fr; gap: 2.5rem; align-items: end; border-bottom: 1px solid var(--tinta); }
 .abertura h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(2.4rem, 7vw, 4.4rem); line-height: 1.02; letter-spacing: -.015em; margin: 0 0 1rem; }
-.abertura h1 em { font-style: italic; color: var(--mar); font-weight: 400; }
+.abertura h1 em { font-style: italic; color: var(--ruim); font-weight: 400; }
 .lede { font-family: var(--serif); font-size: 1.2rem; max-width: 34ch; margin: 0; color: var(--suave); }
 .ficha { margin: 0; border-top: 4px solid var(--tinta); padding-top: .6rem; font-size: .88rem; }
 .ficha .rot { text-transform: uppercase; letter-spacing: .12em; font-size: .72rem; color: var(--suave); margin: 0; }
@@ -56,7 +56,7 @@ body.contraste a { color: #8fd0ff; }
 .numeros .ok .num { color: var(--ok); }
 .numeros .ruim .num { color: var(--ruim); }
 .regua { display: flex; gap: 3px; align-items: flex-end; height: 38px; margin: 1.4rem 0 .4rem; }
-.regua i { flex: 1; min-width: 2px; height: 55%; background: var(--ok); opacity: .55; }
+.regua i { flex: 1; min-width: 2px; height: 55%; background: var(--ok); opacity: .85; }
 .regua i.r { height: 100%; background: var(--ruim); opacity: 1; }
 .regua-leg { margin: 0; font-size: .8rem; color: var(--suave); }
 .aviso { background: var(--aviso-bg); color: var(--aviso-tx); border-left: 6px solid var(--aviso-tx); padding: .9rem 1.1rem; margin: 1.6rem 0 0; font-weight: 600; }
@@ -161,12 +161,12 @@ body.contraste .flutuante { background: #ffe600; color: #000; }
 body.contraste .pin.ok { background: #000; color: #7dff8f; border-color: #7dff8f; }
 body.contraste .pin.ruim { background: #000; color: #ff9a9a; border-color: #ff9a9a; }
 .leaflet-container { font-family: var(--sans); }
-.leaflet-container a { color: var(--mar-esc); }
+.leaflet-container a { color: #0a0a0a; }
 .pop h4 { font-family: var(--serif); font-size: 1.05rem; margin: 0 0 .15rem; }
-.pop p { margin: 0 0 .5rem; font-size: .8rem; color: #4d5b63; }
+.pop p { margin: 0 0 .5rem; font-size: .8rem; color: #4a4a4a; }
 .pop ul { list-style: none; margin: 0 0 .5rem; padding: 0; font-size: .9rem; }
 .pop li { margin: .2rem 0; }
-.pop .st-ok { color: #0b5560; font-weight: 700; }
-.pop .st-ruim { color: #b02a14; font-weight: 700; }
+.pop .st-ok { color: #0a0a0a; font-weight: 700; }
+.pop .st-ruim { color: #c4161c; font-weight: 700; }
 .pop button { font: inherit; font-size: .85rem; padding: .35rem .7rem; border: 1px solid #12232d; background: #fff; cursor: pointer; min-height: 36px; }
 @media (max-width: 600px) { #mapa { height: 62vh; min-height: 340px; } .mapa-secao { padding-top: 1.4rem; } }
