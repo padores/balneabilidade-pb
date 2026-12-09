@@ -110,9 +110,9 @@ a = add_after(corpo, "1) Comprovação do desenvolvimento do projeto", modelo=co
 b = add_after(a, "Vídeo de apresentação (até 5 minutos): ", modelo=corpo)
 pendente(b, "[PENDENTE: gravar o vídeo, se apresentar e colar aqui o link]")
 c = add_after(b, "Código-fonte (GitHub): ", modelo=corpo)
-pendente(c, "[PENDENTE: publicar a pasta Balneabilidade/site em um repositório e colar aqui o link]")
+c.add_run("https://github.com/padores/balneabilidade-pb")
 e = add_after(c, "Site em funcionamento: ", modelo=corpo)
-pendente(e, "[PENDENTE: colar aqui o link do site publicado, ex.: GitHub Pages]")
+e.add_run("https://padores.github.io/balneabilidade-pb/")
 f = add_after(e, "Fonte dos dados: SUDEMA, Relatório de Balneabilidade 13/2026 (arquivo PDF oficial), cujos pontos foram transcritos dos mapas e "
                  "conferidos um a um. O script gerar_dados.py regenera o arquivo de dados a cada novo boletim.", modelo=corpo)
 g = add_after(f, "2) Comprovação da aplicação na comunidade local (alternativa III – feedback e fluxo de acessos)", modelo=corpo, bold=True)
