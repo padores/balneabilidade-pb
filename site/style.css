@@ -102,6 +102,7 @@ body.contraste .rodape { background: #000; border-top: 2px solid #fff; color: #f
 .flutuante { position: fixed; right: 1rem; bottom: 1rem; z-index: 20; background: var(--tinta); color: var(--papel); padding: .85rem 1.2rem; min-height: 48px; font-weight: 700; text-decoration: none; box-shadow: 0 3px 12px rgba(0,0,0,.3); }
 body.contraste .flutuante { background: #ffe600; color: #000; }
 .flutuante[hidden] { display: none; }
+@media (min-width: 601px) { .flutuante { display: none; } }
 
 @media (max-width: 780px) {
   .abertura { grid-template-columns: 1fr; gap: 1.6rem; padding-top: 2rem; }

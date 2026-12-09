@@ -2,3 +2,4 @@ fonte/
 *.docx
 __pycache__/
 .claude/
+video/
