@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Balneabilidade PB – Posso entrar no mar?</title>
+  <meta name="description" content="Consulte se o ponto de coleta da praia está próprio ou impróprio para banho no litoral da Paraíba, com base nos relatórios oficiais da SUDEMA.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="pular" href="#resultado">Pular para os resultados</a>
+
+  <header class="topo">
+    <div class="container topo-linha">
+      <div>
+        <p class="marca">Balneabilidade PB</p>
+        <p class="subtitulo">Posso entrar no mar? Consulte as praias do litoral paraibano.</p>
+      </div>
+      <div class="ferramentas" role="group" aria-label="Ajustes de leitura">
+        <button type="button" id="aMenos" aria-label="Diminuir tamanho do texto">A−</button>
+        <button type="button" id="aMais" aria-label="Aumentar tamanho do texto">A+</button>
+        <button type="button" id="contraste" aria-pressed="false">Alto contraste</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container">
+    <section aria-labelledby="t-boletim" class="cartao">
+      <h1 id="t-boletim">Situação das praias</h1>
+      <p id="info-boletim" class="info">Carregando dados…</p>
+      <div id="aviso-defasagem" class="aviso" role="alert" hidden></div>
+      <div id="resumo" class="resumo" aria-live="polite"></div>
+    </section>
+
+    <section aria-labelledby="t-busca" class="cartao">
+      <h2 id="t-busca">Buscar ponto de coleta</h2>
+      <form id="filtros" class="filtros" role="search" onsubmit="return false">
+        <div class="campo">
+          <label for="busca">Nome da praia ou do local</label>
+          <input type="search" id="busca" placeholder="Ex.: Tambaú, Cabo Branco, Jacumã" autocomplete="off">
+        </div>
+        <div class="campo">
+          <label for="municipio">Município</label>
+          <select id="municipio"><option value="">Todos</option></select>
+        </div>
+        <div class="campo">
+          <label for="situacao">Situação</label>
+          <select id="situacao">
+            <option value="">Todas</option>
+            <option value="propria">Própria para banho</option>
+            <option value="impropria">Imprópria para banho</option>
+          </select>
+        </div>
+      </form>
+      <p id="contagem" class="contagem" aria-live="polite"></p>
+    </section>
+
+    <section id="resultado" aria-label="Resultados" tabindex="-1">
+      <div id="lista" class="lista"></div>
+    </section>
+
+    <section aria-labelledby="t-como" class="cartao">
+      <h2 id="t-como">Como interpretar</h2>
+      <ul class="legenda">
+        <li><span class="selo propria">✔ Própria</span> Ponto de coleta com índice dentro do padrão de balneabilidade.</li>
+        <li><span class="selo impropria">✖ Imprópria</span> Ponto de coleta com índice acima do recomendado. O banho deve ser evitado.</li>
+      </ul>
+      <p>Segundo a SUDEMA, o resultado vale <strong>apenas para os 100 metros à direita e à esquerda</strong> do ponto de coleta. O restante da praia é considerado apto para o banho até que novos dados justifiquem outra avaliação.</p>
+      <p>A SUDEMA divulga um relatório por semana. Veja sempre a data de amostragem acima: a água pode mudar de uma semana para outra, principalmente depois de chuvas fortes.</p>
+    </section>
+
+    <section aria-labelledby="t-denuncia" class="cartao">
+      <h2 id="t-denuncia">Denúncias e fonte oficial</h2>
+      <p>Para denunciar ligações clandestinas ou despejos irregulares, fale com a Ouvidoria da SUDEMA: telefones <a href="tel:+558336901986">(83) 3690-1986</a> e <a href="tel:+5583988147699">(83) 98814-7699</a>, e-mail <a href="mailto:ouvidoria@sudema.pb.gov.br">ouvidoria@sudema.pb.gov.br</a>. O sigilo do denunciante é mantido.</p>
+      <p><a id="link-fonte" href="https://sudema.pb.gov.br/qualidade-do-ambiente/relatorios-de-balneabilidade" rel="noopener">Ver os relatórios oficiais no site da SUDEMA</a></p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Projeto de extensão universitária (UNINTER – Atividade Extensionista II) com foco nos ODS 6, 11 e 14. Site informativo e <strong>não oficial</strong>: os dados pertencem à SUDEMA e podem estar desatualizados. Em caso de dúvida, confirme no site oficial.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

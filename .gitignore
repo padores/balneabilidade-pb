@@ -1,0 +1,4 @@
+fonte/
+*.docx
+__pycache__/
+.claude/

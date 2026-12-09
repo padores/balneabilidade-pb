@@ -1,0 +1,450 @@
+{
+ "boletim": {
+  "numero": "13/2026",
+  "amostragem_inicio": "2026-03-30",
+  "amostragem_fim": "2026-04-01",
+  "proximo_relatorio": "2026-04-10",
+  "fonte_nome": "SUDEMA – Relatório de Balneabilidade 13/2026",
+  "fonte_url": "https://sudema.pb.gov.br/qualidade-do-ambiente/relatorios-de-balneabilidade/2026",
+  "pontos_anunciados": 62
+ },
+ "ordem_municipios": [
+  "Mataraca",
+  "Baía da Traição",
+  "Rio Tinto",
+  "Lucena",
+  "Cabedelo",
+  "João Pessoa",
+  "Conde",
+  "Pitimbú"
+ ],
+ "pontos": [
+  {
+   "municipio": "Mataraca",
+   "praia": "Barra do Guajú",
+   "local": "Divisa RN/PB",
+   "status": "propria",
+   "pagina_pdf": 2
+  },
+  {
+   "municipio": "Mataraca",
+   "praia": "Pavuna",
+   "local": "Lagoa da Pavuna",
+   "status": "propria",
+   "pagina_pdf": 3
+  },
+  {
+   "municipio": "Mataraca",
+   "praia": "Baleia e Barra de Camaratuba",
+   "local": "Rua Valfredo Medeiro",
+   "status": "propria",
+   "pagina_pdf": 4
+  },
+  {
+   "municipio": "Mataraca",
+   "praia": "Baleia e Barra de Camaratuba",
+   "local": "Foz do Rio Camaratuba",
+   "status": "propria",
+   "pagina_pdf": 4
+  },
+  {
+   "municipio": "Baía da Traição",
+   "praia": "Tambá e Praia do Forte",
+   "local": "PB-008",
+   "status": "propria",
+   "pagina_pdf": 5
+  },
+  {
+   "municipio": "Baía da Traição",
+   "praia": "Tambá e Praia do Forte",
+   "local": "Rua Matias Freire",
+   "status": "propria",
+   "pagina_pdf": 5
+  },
+  {
+   "municipio": "Baía da Traição",
+   "praia": "Baía da Traição, Trincheiras e Acajutibiró",
+   "local": "Final da Rua Osvaldo Trigueiro",
+   "status": "propria",
+   "pagina_pdf": 6
+  },
+  {
+   "municipio": "Baía da Traição",
+   "praia": "Baía da Traição, Trincheiras e Acajutibiró",
+   "local": "Próximo à Barreira de Corais da Praia de Baía da Traição",
+   "status": "propria",
+   "pagina_pdf": 6
+  },
+  {
+   "municipio": "Baía da Traição",
+   "praia": "Baía da Traição, Trincheiras e Acajutibiró",
+   "local": "Rua da Prainha",
+   "status": "propria",
+   "pagina_pdf": 6
+  },
+  {
+   "municipio": "Rio Tinto",
+   "praia": "Barra de Mamanguape e Praia de Campina",
+   "local": "Rua Pôr do Sol",
+   "status": "propria",
+   "pagina_pdf": 7
+  },
+  {
+   "municipio": "Rio Tinto",
+   "praia": "Barra de Mamanguape e Praia de Campina",
+   "local": "PB 008",
+   "status": "propria",
+   "pagina_pdf": 7
+  },
+  {
+   "municipio": "Rio Tinto",
+   "praia": "Praia de Oiteiro",
+   "local": "PB 008",
+   "status": "propria",
+   "pagina_pdf": 8
+  },
+  {
+   "municipio": "Lucena",
+   "praia": "Bonsucesso e Lucena",
+   "local": "Rua Mariano de Souza Falcão",
+   "status": "propria",
+   "pagina_pdf": 9
+  },
+  {
+   "municipio": "Lucena",
+   "praia": "Bonsucesso e Lucena",
+   "local": "Rua Otávio M. Falcão",
+   "status": "propria",
+   "pagina_pdf": 9
+  },
+  {
+   "municipio": "Lucena",
+   "praia": "Ponta de Lucena",
+   "local": "Rua Eugênio de Souza Falcão",
+   "status": "propria",
+   "pagina_pdf": 10
+  },
+  {
+   "municipio": "Lucena",
+   "praia": "Gameleira e Fagundes",
+   "local": "Rua Porfírio Guedes Lucena",
+   "status": "propria",
+   "pagina_pdf": 11
+  },
+  {
+   "municipio": "Lucena",
+   "praia": "Gameleira e Fagundes",
+   "local": "Rua Gilberto da São Patrício",
+   "status": "propria",
+   "pagina_pdf": 11
+  },
+  {
+   "municipio": "Lucena",
+   "praia": "Costinha",
+   "local": "Rua Santo Antônio",
+   "status": "propria",
+   "pagina_pdf": 12
+  },
+  {
+   "municipio": "Cabedelo",
+   "praia": "Miramar, Ponta de Mato e Formosa",
+   "local": "Rua da Onda",
+   "status": "propria",
+   "pagina_pdf": 13
+  },
+  {
+   "municipio": "Cabedelo",
+   "praia": "Miramar, Ponta de Mato e Formosa",
+   "local": "Avenida Oceano Atlântico",
+   "status": "propria",
+   "pagina_pdf": 13
+  },
+  {
+   "municipio": "Cabedelo",
+   "praia": "Miramar, Ponta de Mato e Formosa",
+   "local": "Rua Joarez Távora",
+   "status": "propria",
+   "pagina_pdf": 13
+  },
+  {
+   "municipio": "Cabedelo",
+   "praia": "Areia Dourada e Camboinha",
+   "local": "Rua Zilda Pessoa Barredo",
+   "status": "propria",
+   "pagina_pdf": 14
+  },
+  {
+   "municipio": "Cabedelo",
+   "praia": "Areia Dourada e Camboinha",
+   "local": "Rua Maria Fernandes Viana",
+   "status": "propria",
+   "pagina_pdf": 14
+  },
+  {
+   "municipio": "Cabedelo",
+   "praia": "Poço e Ponta de Campina",
+   "local": "Rua Santa Cavalcante",
+   "status": "propria",
+   "pagina_pdf": 15
+  },
+  {
+   "municipio": "Cabedelo",
+   "praia": "Poço e Ponta de Campina",
+   "local": "Rua Henrique Siqueira",
+   "status": "propria",
+   "pagina_pdf": 15
+  },
+  {
+   "municipio": "Cabedelo",
+   "praia": "Intermares",
+   "local": "Avenida Mar Vermelho",
+   "status": "propria",
+   "pagina_pdf": 16
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Bessa I e Bessa",
+   "local": "Avenida Arthur Monteiro de Paiva",
+   "status": "propria",
+   "pagina_pdf": 17
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Bessa I e Bessa",
+   "local": "Rua Severino Nicolau de Melo",
+   "status": "propria",
+   "pagina_pdf": 17
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Bessa II",
+   "local": "Rua Antônio Batista de Araújo",
+   "status": "propria",
+   "pagina_pdf": 18
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Manaíra e Tambaú",
+   "local": "Avenida João Maurício",
+   "status": "propria",
+   "pagina_pdf": 19
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Manaíra e Tambaú",
+   "local": "Avenida Manoel Moraes",
+   "status": "propria",
+   "pagina_pdf": 19
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Manaíra e Tambaú",
+   "local": "Rua Geraldo Costa",
+   "status": "propria",
+   "pagina_pdf": 19
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Manaíra e Tambaú",
+   "local": "Avenida Senador Ruy Carneiro",
+   "status": "impropria",
+   "pagina_pdf": 19
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Manaíra e Tambaú",
+   "local": "Rua José Augusto Trindade",
+   "status": "propria",
+   "pagina_pdf": 19
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Cabo Branco",
+   "local": "Avenida Monsenhor Odilon Coutinho",
+   "status": "propria",
+   "pagina_pdf": 20
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Cabo Branco",
+   "local": "Avenida Cabo Branco (trecho norte)",
+   "status": "propria",
+   "pagina_pdf": 20
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Cabo Branco",
+   "local": "Rua Áurea",
+   "status": "propria",
+   "pagina_pdf": 20
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Cabo Branco",
+   "local": "Avenida Cabo Branco (trecho sul)",
+   "status": "propria",
+   "pagina_pdf": 20
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Seixas",
+   "local": "Rua do Pescadores",
+   "status": "propria",
+   "pagina_pdf": 21
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Seixas",
+   "local": "Rua das Jangadas",
+   "status": "propria",
+   "pagina_pdf": 21
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Penha",
+   "local": "Rua Ver. Mario Torres de Andrade",
+   "status": "propria",
+   "pagina_pdf": 22
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Penha",
+   "local": "Avenida Praia dos Pescadores",
+   "status": "propria",
+   "pagina_pdf": 22
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Jacarapé e Sol",
+   "local": "Rua Manoel Cândido Soares",
+   "status": "propria",
+   "pagina_pdf": 23
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Jacarapé e Sol",
+   "local": "Rua Francisca Edite Fernandes Moreira",
+   "status": "impropria",
+   "pagina_pdf": 23
+  },
+  {
+   "municipio": "João Pessoa",
+   "praia": "Barra do Gramame",
+   "local": "Rua Gutemberg de Souza",
+   "status": "propria",
+   "pagina_pdf": 24
+  },
+  {
+   "municipio": "Conde",
+   "praia": "Amor e Jacumã",
+   "local": "Acesso à Praia do Amor",
+   "status": "propria",
+   "pagina_pdf": 25
+  },
+  {
+   "municipio": "Conde",
+   "praia": "Amor e Jacumã",
+   "local": "Rua Dez de Janeiro Balneário",
+   "status": "propria",
+   "pagina_pdf": 25
+  },
+  {
+   "municipio": "Conde",
+   "praia": "Carapibús e Tabatinga",
+   "local": "Avenida Beira Mar",
+   "status": "propria",
+   "pagina_pdf": 26
+  },
+  {
+   "municipio": "Conde",
+   "praia": "Carapibús e Tabatinga",
+   "local": "Avenida Tabatinga I",
+   "status": "propria",
+   "pagina_pdf": 26
+  },
+  {
+   "municipio": "Conde",
+   "praia": "Coqueirinho",
+   "local": "Estrada para Coqueirinho",
+   "status": "propria",
+   "pagina_pdf": 27
+  },
+  {
+   "municipio": "Conde",
+   "praia": "Tambaba",
+   "local": "Pedra do Coqueiro de Tambaba",
+   "status": "propria",
+   "pagina_pdf": 28
+  },
+  {
+   "municipio": "Conde",
+   "praia": "Barra do Graú",
+   "local": "Avenida Rio Paraíba",
+   "status": "propria",
+   "pagina_pdf": 29
+  },
+  {
+   "municipio": "Pitimbú",
+   "praia": "Bela",
+   "local": "Avenida Oceano Atlântico",
+   "status": "propria",
+   "pagina_pdf": 30
+  },
+  {
+   "municipio": "Pitimbú",
+   "praia": "Barra do Abiaí",
+   "local": "Rio Abiaí",
+   "status": "propria",
+   "pagina_pdf": 31
+  },
+  {
+   "municipio": "Pitimbú",
+   "praia": "Pitimbú, Maceió e Guarita",
+   "local": "Rua da Paz",
+   "status": "propria",
+   "pagina_pdf": 32
+  },
+  {
+   "municipio": "Pitimbú",
+   "praia": "Pitimbú, Maceió e Guarita",
+   "local": "Avenida Beira Mar (trecho norte)",
+   "status": "impropria",
+   "pagina_pdf": 32
+  },
+  {
+   "municipio": "Pitimbú",
+   "praia": "Pitimbú, Maceió e Guarita",
+   "local": "Avenida Beira Mar (trecho sul)",
+   "status": "propria",
+   "pagina_pdf": 32
+  },
+  {
+   "municipio": "Pitimbú",
+   "praia": "Azul/Santa Rita e Coqueiros",
+   "local": "Avenida Antônio Tavares",
+   "status": "propria",
+   "pagina_pdf": 33
+  },
+  {
+   "municipio": "Pitimbú",
+   "praia": "Azul/Santa Rita e Coqueiros",
+   "local": "Rua da Praia",
+   "status": "propria",
+   "pagina_pdf": 33
+  },
+  {
+   "municipio": "Pitimbú",
+   "praia": "Ponta dos Coqueiros e Acaú/Pontinha",
+   "local": "Rua Almirante Tamandaré",
+   "status": "propria",
+   "pagina_pdf": 34
+  },
+  {
+   "municipio": "Pitimbú",
+   "praia": "Ponta dos Coqueiros e Acaú/Pontinha",
+   "local": "Rua Projetada 5",
+   "status": "propria",
+   "pagina_pdf": 34
+  }
+ ]
+}
