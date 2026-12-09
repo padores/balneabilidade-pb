@@ -24,427 +24,610 @@
    "praia": "Barra do Guajú",
    "local": "Divisa RN/PB",
    "status": "propria",
-   "pagina_pdf": 2
+   "pagina_pdf": 2,
+   "lat": -6.49,
+   "lon": -34.977,
+   "posicao": "praia"
   },
   {
    "municipio": "Mataraca",
    "praia": "Pavuna",
    "local": "Lagoa da Pavuna",
    "status": "propria",
-   "pagina_pdf": 3
+   "pagina_pdf": 3,
+   "lat": -6.5522,
+   "lon": -34.9664,
+   "posicao": "praia"
   },
   {
    "municipio": "Mataraca",
    "praia": "Baleia e Barra de Camaratuba",
    "local": "Rua Valfredo Medeiro",
    "status": "propria",
-   "pagina_pdf": 4
+   "pagina_pdf": 4,
+   "lat": -6.5938,
+   "lon": -34.9662,
+   "posicao": "praia"
   },
   {
    "municipio": "Mataraca",
    "praia": "Baleia e Barra de Camaratuba",
    "local": "Foz do Rio Camaratuba",
    "status": "propria",
-   "pagina_pdf": 4
+   "pagina_pdf": 4,
+   "lat": -6.5938,
+   "lon": -34.9662,
+   "posicao": "praia"
   },
   {
    "municipio": "Baía da Traição",
    "praia": "Tambá e Praia do Forte",
    "local": "PB-008",
    "status": "propria",
-   "pagina_pdf": 5
+   "pagina_pdf": 5,
+   "lat": -6.6782,
+   "lon": -34.9486,
+   "posicao": "praia"
   },
   {
    "municipio": "Baía da Traição",
    "praia": "Tambá e Praia do Forte",
    "local": "Rua Matias Freire",
    "status": "propria",
-   "pagina_pdf": 5
+   "pagina_pdf": 5,
+   "lat": -6.6782,
+   "lon": -34.9486,
+   "posicao": "praia"
   },
   {
    "municipio": "Baía da Traição",
    "praia": "Baía da Traição, Trincheiras e Acajutibiró",
    "local": "Final da Rua Osvaldo Trigueiro",
    "status": "propria",
-   "pagina_pdf": 6
+   "pagina_pdf": 6,
+   "lat": -6.628,
+   "lon": -34.963,
+   "posicao": "praia"
   },
   {
    "municipio": "Baía da Traição",
    "praia": "Baía da Traição, Trincheiras e Acajutibiró",
    "local": "Próximo à Barreira de Corais da Praia de Baía da Traição",
    "status": "propria",
-   "pagina_pdf": 6
+   "pagina_pdf": 6,
+   "lat": -6.628,
+   "lon": -34.963,
+   "posicao": "praia"
   },
   {
    "municipio": "Baía da Traição",
    "praia": "Baía da Traição, Trincheiras e Acajutibiró",
    "local": "Rua da Prainha",
    "status": "propria",
-   "pagina_pdf": 6
+   "pagina_pdf": 6,
+   "lat": -6.628,
+   "lon": -34.963,
+   "posicao": "praia"
   },
   {
    "municipio": "Rio Tinto",
    "praia": "Barra de Mamanguape e Praia de Campina",
    "local": "Rua Pôr do Sol",
    "status": "propria",
-   "pagina_pdf": 7
+   "pagina_pdf": 7,
+   "lat": -6.779,
+   "lon": -34.9177,
+   "posicao": "praia"
   },
   {
    "municipio": "Rio Tinto",
    "praia": "Barra de Mamanguape e Praia de Campina",
    "local": "PB 008",
    "status": "propria",
-   "pagina_pdf": 7
+   "pagina_pdf": 7,
+   "lat": -6.779,
+   "lon": -34.9177,
+   "posicao": "praia"
   },
   {
    "municipio": "Rio Tinto",
    "praia": "Praia de Oiteiro",
    "local": "PB 008",
    "status": "propria",
-   "pagina_pdf": 8
+   "pagina_pdf": 8,
+   "lat": -6.847,
+   "lon": -34.9061,
+   "posicao": "praia"
   },
   {
    "municipio": "Lucena",
    "praia": "Bonsucesso e Lucena",
    "local": "Rua Mariano de Souza Falcão",
    "status": "propria",
-   "pagina_pdf": 9
+   "pagina_pdf": 9,
+   "lat": -6.8739,
+   "lon": -34.895,
+   "posicao": "praia"
   },
   {
    "municipio": "Lucena",
    "praia": "Bonsucesso e Lucena",
    "local": "Rua Otávio M. Falcão",
    "status": "propria",
-   "pagina_pdf": 9
+   "pagina_pdf": 9,
+   "lat": -6.8739,
+   "lon": -34.895,
+   "posicao": "praia"
   },
   {
    "municipio": "Lucena",
    "praia": "Ponta de Lucena",
    "local": "Rua Eugênio de Souza Falcão",
    "status": "propria",
-   "pagina_pdf": 10
+   "pagina_pdf": 10,
+   "lat": -6.9095,
+   "lon": -34.858,
+   "posicao": "praia"
   },
   {
    "municipio": "Lucena",
    "praia": "Gameleira e Fagundes",
    "local": "Rua Porfírio Guedes Lucena",
    "status": "propria",
-   "pagina_pdf": 11
+   "pagina_pdf": 11,
+   "lat": -6.9243,
+   "lon": -34.8647,
+   "posicao": "praia"
   },
   {
    "municipio": "Lucena",
    "praia": "Gameleira e Fagundes",
    "local": "Rua Gilberto da São Patrício",
    "status": "propria",
-   "pagina_pdf": 11
+   "pagina_pdf": 11,
+   "lat": -6.9243,
+   "lon": -34.8647,
+   "posicao": "praia"
   },
   {
    "municipio": "Lucena",
    "praia": "Costinha",
    "local": "Rua Santo Antônio",
    "status": "propria",
-   "pagina_pdf": 12
+   "pagina_pdf": 12,
+   "lat": -6.9645,
+   "lon": -34.8552,
+   "posicao": "praia"
   },
   {
    "municipio": "Cabedelo",
    "praia": "Miramar, Ponta de Mato e Formosa",
    "local": "Rua da Onda",
    "status": "propria",
-   "pagina_pdf": 13
+   "pagina_pdf": 13,
+   "lat": -6.9653,
+   "lon": -34.8336,
+   "posicao": "praia"
   },
   {
    "municipio": "Cabedelo",
    "praia": "Miramar, Ponta de Mato e Formosa",
    "local": "Avenida Oceano Atlântico",
    "status": "propria",
-   "pagina_pdf": 13
+   "pagina_pdf": 13,
+   "lat": -6.9653,
+   "lon": -34.8336,
+   "posicao": "praia"
   },
   {
    "municipio": "Cabedelo",
    "praia": "Miramar, Ponta de Mato e Formosa",
    "local": "Rua Joarez Távora",
    "status": "propria",
-   "pagina_pdf": 13
+   "pagina_pdf": 13,
+   "lat": -6.9653,
+   "lon": -34.8336,
+   "posicao": "praia"
   },
   {
    "municipio": "Cabedelo",
    "praia": "Areia Dourada e Camboinha",
    "local": "Rua Zilda Pessoa Barredo",
    "status": "propria",
-   "pagina_pdf": 14
+   "pagina_pdf": 14,
+   "lat": -6.9914,
+   "lon": -34.8271,
+   "posicao": "praia"
   },
   {
    "municipio": "Cabedelo",
    "praia": "Areia Dourada e Camboinha",
    "local": "Rua Maria Fernandes Viana",
    "status": "propria",
-   "pagina_pdf": 14
+   "pagina_pdf": 14,
+   "lat": -6.9914,
+   "lon": -34.8271,
+   "posicao": "praia"
   },
   {
    "municipio": "Cabedelo",
    "praia": "Poço e Ponta de Campina",
    "local": "Rua Santa Cavalcante",
    "status": "propria",
-   "pagina_pdf": 15
+   "pagina_pdf": 15,
+   "lat": -7.0202,
+   "lon": -34.8294,
+   "posicao": "praia"
   },
   {
    "municipio": "Cabedelo",
    "praia": "Poço e Ponta de Campina",
    "local": "Rua Henrique Siqueira",
    "status": "propria",
-   "pagina_pdf": 15
+   "pagina_pdf": 15,
+   "lat": -7.0202,
+   "lon": -34.8294,
+   "posicao": "praia"
   },
   {
    "municipio": "Cabedelo",
    "praia": "Intermares",
    "local": "Avenida Mar Vermelho",
    "status": "propria",
-   "pagina_pdf": 16
+   "pagina_pdf": 16,
+   "lat": -7.0466,
+   "lon": -34.8413,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Bessa I e Bessa",
    "local": "Avenida Arthur Monteiro de Paiva",
    "status": "propria",
-   "pagina_pdf": 17
+   "pagina_pdf": 17,
+   "lat": -7.0767,
+   "lon": -34.8297,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Bessa I e Bessa",
    "local": "Rua Severino Nicolau de Melo",
    "status": "propria",
-   "pagina_pdf": 17
+   "pagina_pdf": 17,
+   "lat": -7.0767,
+   "lon": -34.8297,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Bessa II",
    "local": "Rua Antônio Batista de Araújo",
    "status": "propria",
-   "pagina_pdf": 18
+   "pagina_pdf": 18,
+   "lat": -7.0632,
+   "lon": -34.8405,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Manaíra e Tambaú",
    "local": "Avenida João Maurício",
    "status": "propria",
-   "pagina_pdf": 19
+   "pagina_pdf": 19,
+   "lat": -7.1098,
+   "lon": -34.8258,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Manaíra e Tambaú",
    "local": "Avenida Manoel Moraes",
    "status": "propria",
-   "pagina_pdf": 19
+   "pagina_pdf": 19,
+   "lat": -7.1098,
+   "lon": -34.8258,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Manaíra e Tambaú",
    "local": "Rua Geraldo Costa",
    "status": "propria",
-   "pagina_pdf": 19
+   "pagina_pdf": 19,
+   "lat": -7.1098,
+   "lon": -34.8258,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Manaíra e Tambaú",
    "local": "Avenida Senador Ruy Carneiro",
    "status": "impropria",
-   "pagina_pdf": 19
+   "pagina_pdf": 19,
+   "lat": -7.1137,
+   "lon": -34.8313,
+   "posicao": "rua"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Manaíra e Tambaú",
    "local": "Rua José Augusto Trindade",
    "status": "propria",
-   "pagina_pdf": 19
+   "pagina_pdf": 19,
+   "lat": -7.1098,
+   "lon": -34.8258,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Cabo Branco",
    "local": "Avenida Monsenhor Odilon Coutinho",
    "status": "propria",
-   "pagina_pdf": 20
+   "pagina_pdf": 20,
+   "lat": -7.1329,
+   "lon": -34.8207,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Cabo Branco",
    "local": "Avenida Cabo Branco (trecho norte)",
    "status": "propria",
-   "pagina_pdf": 20
+   "pagina_pdf": 20,
+   "lat": -7.1329,
+   "lon": -34.8207,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Cabo Branco",
    "local": "Rua Áurea",
    "status": "propria",
-   "pagina_pdf": 20
+   "pagina_pdf": 20,
+   "lat": -7.1329,
+   "lon": -34.8207,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Cabo Branco",
    "local": "Avenida Cabo Branco (trecho sul)",
    "status": "propria",
-   "pagina_pdf": 20
+   "pagina_pdf": 20,
+   "lat": -7.1329,
+   "lon": -34.8207,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Seixas",
    "local": "Rua do Pescadores",
    "status": "propria",
-   "pagina_pdf": 21
+   "pagina_pdf": 21,
+   "lat": -7.154,
+   "lon": -34.7935,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Seixas",
    "local": "Rua das Jangadas",
    "status": "propria",
-   "pagina_pdf": 21
+   "pagina_pdf": 21,
+   "lat": -7.154,
+   "lon": -34.7935,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Penha",
    "local": "Rua Ver. Mario Torres de Andrade",
    "status": "propria",
-   "pagina_pdf": 22
+   "pagina_pdf": 22,
+   "lat": -7.169,
+   "lon": -34.7959,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Penha",
    "local": "Avenida Praia dos Pescadores",
    "status": "propria",
-   "pagina_pdf": 22
+   "pagina_pdf": 22,
+   "lat": -7.169,
+   "lon": -34.7959,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Jacarapé e Sol",
    "local": "Rua Manoel Cândido Soares",
    "status": "propria",
-   "pagina_pdf": 23
+   "pagina_pdf": 23,
+   "lat": -7.1913,
+   "lon": -34.7948,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Jacarapé e Sol",
    "local": "Rua Francisca Edite Fernandes Moreira",
    "status": "impropria",
-   "pagina_pdf": 23
+   "pagina_pdf": 23,
+   "lat": -7.1913,
+   "lon": -34.7948,
+   "posicao": "praia"
   },
   {
    "municipio": "João Pessoa",
    "praia": "Barra do Gramame",
    "local": "Rua Gutemberg de Souza",
    "status": "propria",
-   "pagina_pdf": 24
+   "pagina_pdf": 24,
+   "lat": -7.2188,
+   "lon": -34.8118,
+   "posicao": "praia"
   },
   {
    "municipio": "Conde",
    "praia": "Amor e Jacumã",
    "local": "Acesso à Praia do Amor",
    "status": "propria",
-   "pagina_pdf": 25
+   "pagina_pdf": 25,
+   "lat": -7.2674,
+   "lon": -34.8039,
+   "posicao": "praia"
   },
   {
    "municipio": "Conde",
    "praia": "Amor e Jacumã",
    "local": "Rua Dez de Janeiro Balneário",
    "status": "propria",
-   "pagina_pdf": 25
+   "pagina_pdf": 25,
+   "lat": -7.2674,
+   "lon": -34.8039,
+   "posicao": "praia"
   },
   {
    "municipio": "Conde",
    "praia": "Carapibús e Tabatinga",
    "local": "Avenida Beira Mar",
    "status": "propria",
-   "pagina_pdf": 26
+   "pagina_pdf": 26,
+   "lat": -7.2994,
+   "lon": -34.7991,
+   "posicao": "praia"
   },
   {
    "municipio": "Conde",
    "praia": "Carapibús e Tabatinga",
    "local": "Avenida Tabatinga I",
    "status": "propria",
-   "pagina_pdf": 26
+   "pagina_pdf": 26,
+   "lat": -7.2994,
+   "lon": -34.7991,
+   "posicao": "praia"
   },
   {
    "municipio": "Conde",
    "praia": "Coqueirinho",
    "local": "Estrada para Coqueirinho",
    "status": "propria",
-   "pagina_pdf": 27
+   "pagina_pdf": 27,
+   "lat": -7.3298,
+   "lon": -34.7954,
+   "posicao": "praia"
   },
   {
    "municipio": "Conde",
    "praia": "Tambaba",
    "local": "Pedra do Coqueiro de Tambaba",
    "status": "propria",
-   "pagina_pdf": 28
+   "pagina_pdf": 28,
+   "lat": -7.3651,
+   "lon": -34.7982,
+   "posicao": "praia"
   },
   {
    "municipio": "Conde",
    "praia": "Barra do Graú",
    "local": "Avenida Rio Paraíba",
    "status": "propria",
-   "pagina_pdf": 29
+   "pagina_pdf": 29,
+   "lat": -7.384,
+   "lon": -34.8026,
+   "posicao": "praia"
   },
   {
    "municipio": "Pitimbú",
    "praia": "Bela",
    "local": "Avenida Oceano Atlântico",
    "status": "propria",
-   "pagina_pdf": 30
+   "pagina_pdf": 30,
+   "lat": -7.4027,
+   "lon": -34.805,
+   "posicao": "praia"
   },
   {
    "municipio": "Pitimbú",
    "praia": "Barra do Abiaí",
    "local": "Rio Abiaí",
    "status": "propria",
-   "pagina_pdf": 31
+   "pagina_pdf": 31,
+   "lat": -7.4427,
+   "lon": -34.8104,
+   "posicao": "praia"
   },
   {
    "municipio": "Pitimbú",
    "praia": "Pitimbú, Maceió e Guarita",
    "local": "Rua da Paz",
    "status": "propria",
-   "pagina_pdf": 32
+   "pagina_pdf": 32,
+   "lat": -7.4743,
+   "lon": -34.8065,
+   "posicao": "praia"
   },
   {
    "municipio": "Pitimbú",
    "praia": "Pitimbú, Maceió e Guarita",
    "local": "Avenida Beira Mar (trecho norte)",
    "status": "impropria",
-   "pagina_pdf": 32
+   "pagina_pdf": 32,
+   "lat": -7.4828,
+   "lon": -34.8128,
+   "posicao": "rua"
   },
   {
    "municipio": "Pitimbú",
    "praia": "Pitimbú, Maceió e Guarita",
    "local": "Avenida Beira Mar (trecho sul)",
    "status": "propria",
-   "pagina_pdf": 32
+   "pagina_pdf": 32,
+   "lat": -7.4743,
+   "lon": -34.8065,
+   "posicao": "praia"
   },
   {
    "municipio": "Pitimbú",
    "praia": "Azul/Santa Rita e Coqueiros",
    "local": "Avenida Antônio Tavares",
    "status": "propria",
-   "pagina_pdf": 33
+   "pagina_pdf": 33,
+   "lat": -7.5221,
+   "lon": -34.8157,
+   "posicao": "praia"
   },
   {
    "municipio": "Pitimbú",
    "praia": "Azul/Santa Rita e Coqueiros",
    "local": "Rua da Praia",
    "status": "propria",
-   "pagina_pdf": 33
+   "pagina_pdf": 33,
+   "lat": -7.5221,
+   "lon": -34.8157,
+   "posicao": "praia"
   },
   {
    "municipio": "Pitimbú",
    "praia": "Ponta dos Coqueiros e Acaú/Pontinha",
    "local": "Rua Almirante Tamandaré",
    "status": "propria",
-   "pagina_pdf": 34
+   "pagina_pdf": 34,
+   "lat": -7.5428,
+   "lon": -34.8233,
+   "posicao": "praia"
   },
   {
    "municipio": "Pitimbú",
    "praia": "Ponta dos Coqueiros e Acaú/Pontinha",
    "local": "Rua Projetada 5",
    "status": "propria",
-   "pagina_pdf": 34
+   "pagina_pdf": 34,
+   "lat": -7.5428,
+   "lon": -34.8233,
+   "posicao": "praia"
   }
  ]
 }

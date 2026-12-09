@@ -43,6 +43,51 @@
     });
   }
 
+  // Mapa (Leaflet): um marcador por posição; reflete os filtros da lista
+  var mapa = null, camada = null, primeiraVez = true;
+  function iniciarMapa() {
+    if (!window.L) return; // sem biblioteca (offline): a lista continua funcionando
+    $("secao-mapa").hidden = false;
+    mapa = L.map("mapa", { scrollWheelZoom: false }).setView([-7.1, -34.85], 9);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(mapa);
+    camada = L.layerGroup().addTo(mapa);
+    mapa.on("popupopen", function (e) {
+      var b = e.popup.getElement().querySelector("button[data-praia]");
+      if (!b) return;
+      b.addEventListener("click", function () {
+        $("busca").value = b.getAttribute("data-praia"); $("municipio").value = ""; $("situacao").value = "";
+        desenhar(); mapa.closePopup(); $("resultado").scrollIntoView({ behavior: "smooth" });
+      });
+    });
+  }
+  function desenharMapa(lista) {
+    if (!mapa) return;
+    camada.clearLayers();
+    var grupos = {};
+    lista.forEach(function (p) { var k = p.lat + "," + p.lon; (grupos[k] = grupos[k] || []).push(p); });
+    var pts = [];
+    Object.keys(grupos).forEach(function (k) {
+      var ps = grupos[k], ruim = ps.some(function (p) { return p.status === "impropria"; });
+      var nome = ps[0].praia;
+      var li = ps.map(function (p) {
+        var ok = p.status === "propria";
+        return '<li><span class="' + (ok ? "st-ok" : "st-ruim") + '">' + (ok ? "✔ Própria" : "✖ Imprópria") + '</span> · ' + esc(p.local) + '</li>';
+      }).join("");
+      var html = '<div class="pop"><h4>' + esc(nome) + '</h4><p>' + esc(ps[0].municipio) + ' · posição aproximada</p><ul>' + li +
+        '</ul><button type="button" data-praia="' + esc(nome) + '">Ver na lista</button></div>';
+      var icon = L.divIcon({ className: "", html: '<span class="pin ' + (ruim ? "ruim" : "ok") + '">' + (ruim ? "✖" : "✔") + '</span>',
+        iconSize: ruim ? [38, 38] : [30, 30], iconAnchor: ruim ? [19, 19] : [15, 15], popupAnchor: [0, -16] });
+      L.marker([ps[0].lat, ps[0].lon], { icon: icon, zIndexOffset: ruim ? 1000 : 0,
+        title: nome + (ruim ? " – ponto impróprio" : " – própria") }).bindPopup(html).addTo(camada);
+      pts.push([ps[0].lat, ps[0].lon]);
+    });
+    if (pts.length && (primeiraVez || lista.length < dados.pontos.length)) mapa.fitBounds(pts, { padding: [30, 30], maxZoom: 14 });
+    else if (!pts.length) mapa.setView([-7.1, -34.85], 9);
+    primeiraVez = false;
+  }
+
   function desenhar() {
     var q = norm($("busca").value.trim());
     var mun = $("municipio").value, sit = $("situacao").value;
@@ -73,6 +118,7 @@
       });
     });
     $("lista").innerHTML = html;
+    desenharMapa(filtrados);
   }
 
   // Ajustes de leitura (tamanho do texto e contraste), lembrados no navegador
@@ -95,7 +141,7 @@
   window.addEventListener("scroll", function () { fl.hidden = window.scrollY < 700; }, { passive: true });
 
   fetch("data/boletim.json").then(function (r) { return r.json(); }).then(function (d) {
-    dados = d; cabecalho(); popularMunicipios(); desenhar();
+    dados = d; cabecalho(); popularMunicipios(); iniciarMapa(); desenhar();
     ["busca", "municipio", "situacao"].forEach(function (id) { $(id).addEventListener("input", desenhar); });
   }).catch(function () {
     $("info-boletim").textContent = "Não foi possível carregar os dados. Consulte os relatórios diretamente no site da SUDEMA.";

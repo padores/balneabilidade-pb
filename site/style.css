@@ -150,3 +150,23 @@ body.contraste .flutuante { background: #ffe600; color: #000; }
   .selo.impropria { justify-self: start; margin-top: .3rem; }
   .texto { padding: 1.5rem 0; }
 }
+
+/* Mapa */
+.mapa-secao { padding: 2rem 0 .5rem; }
+.mapa-nota { margin: 0 0 1rem; color: var(--suave); font-size: .9rem; max-width: 70ch; }
+#mapa { height: 460px; border: 2px solid var(--tinta); background: var(--papel2); }
+.pin { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; font: 700 16px/1 var(--sans); color: #fff; border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.45); }
+.pin.ok { background: var(--mar); }
+.pin.ruim { background: var(--ruim); width: 38px; height: 38px; font-size: 20px; }
+body.contraste .pin.ok { background: #000; color: #7dff8f; border-color: #7dff8f; }
+body.contraste .pin.ruim { background: #000; color: #ff9a9a; border-color: #ff9a9a; }
+.leaflet-container { font-family: var(--sans); }
+.leaflet-container a { color: var(--mar-esc); }
+.pop h4 { font-family: var(--serif); font-size: 1.05rem; margin: 0 0 .15rem; }
+.pop p { margin: 0 0 .5rem; font-size: .8rem; color: #4d5b63; }
+.pop ul { list-style: none; margin: 0 0 .5rem; padding: 0; font-size: .9rem; }
+.pop li { margin: .2rem 0; }
+.pop .st-ok { color: #0b5560; font-weight: 700; }
+.pop .st-ruim { color: #b02a14; font-weight: 700; }
+.pop button { font: inherit; font-size: .85rem; padding: .35rem .7rem; border: 1px solid #12232d; background: #fff; cursor: pointer; min-height: 36px; }
+@media (max-width: 600px) { #mapa { height: 62vh; min-height: 340px; } .mapa-secao { padding-top: 1.4rem; } }

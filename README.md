@@ -29,3 +29,10 @@ Abra http://localhost:8000.
 - O boletim 13/2026 anuncia 62 pontos, mas os mapas do PDF mostram 61 ícones; foram transcritos os 61 visíveis.
 - Os dados são de 30/03 a 01/04/2026. O site exibe um aviso quando passam de 14 dias da data prevista para o próximo relatório.
 - Fonte oficial: https://sudema.pb.gov.br/qualidade-do-ambiente/relatorios-de-balneabilidade
+
+## Mapa
+
+O site mostra um mapa (Leaflet + OpenStreetMap) com um marcador por trecho de praia. O boletim da SUDEMA não traz coordenadas,
+então as posições em `gerar_dados.py` (`COORDS`) são **aproximadas**: foram obtidas no OpenStreetMap (Nominatim) e conferidas no mapa.
+Para os pontos impróprios, quando a rua foi localizada a menos de 1,5 km do trecho, o marcador usa a posição da rua (`COORDS_RUA`).
+Sem internet, o mapa não carrega e a lista continua funcionando. © colaboradores do OpenStreetMap.
