@@ -91,6 +91,9 @@
     try { localStorage.setItem("bal_contraste", on ? "1" : "0"); } catch (e) {}
   });
 
+  var fl = $("flutuante");
+  window.addEventListener("scroll", function () { fl.hidden = window.scrollY < 700; }, { passive: true });
+
   fetch("data/boletim.json").then(function (r) { return r.json(); }).then(function (d) {
     dados = d; cabecalho(); popularMunicipios(); desenhar();
     ["busca", "municipio", "situacao"].forEach(function (id) { $(id).addEventListener("input", desenhar); });

@@ -97,6 +97,12 @@ body.contraste .selo.impropria { color: #000; }
 body.contraste .rodape { background: #000; border-top: 2px solid #fff; color: #fff; }
 .rodape p { margin: 0; max-width: 78ch; }
 
+.so-desk { display: inline; }
+.ferramentas button#contraste { text-transform: capitalize; }
+.flutuante { position: fixed; right: 1rem; bottom: 1rem; z-index: 20; background: var(--tinta); color: var(--papel); padding: .85rem 1.2rem; min-height: 48px; font-weight: 700; text-decoration: none; box-shadow: 0 3px 12px rgba(0,0,0,.3); }
+body.contraste .flutuante { background: #ffe600; color: #000; }
+.flutuante[hidden] { display: none; }
+
 @media (max-width: 780px) {
   .abertura { grid-template-columns: 1fr; gap: 1.6rem; padding-top: 2rem; }
   .filtros { grid-template-columns: 1fr; }
@@ -105,3 +111,41 @@ body.contraste .rodape { background: #000; border-top: 2px solid #fff; color: #f
 }
 @media (max-width: 520px) { .item { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+/* Mobile primeiro: conteúdo útil já na primeira tela, alvos de toque grandes */
+@media (max-width: 600px) {
+  html { font-size: min(var(--base), 17px); }
+  .container { width: calc(100% - 1.6rem); }
+  .so-desk { display: none; }
+  .topo-linha { flex-wrap: nowrap; padding: .35rem 0; gap: .5rem; }
+  .marca { font-size: 1rem; }
+  .ferramentas { flex-wrap: nowrap; gap: .3rem; }
+  .ferramentas button { padding: .2rem .55rem; font-size: .8rem; }
+  .abertura { padding: 1.2rem 0 1rem; gap: 1rem; }
+  .abertura h1 { font-size: 2.3rem; margin-bottom: .5rem; }
+  .lede { font-size: 1rem; max-width: none; }
+  .ficha { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .7rem; border-top-width: 3px; }
+  .ficha .rot { width: 100%; }
+  .ficha .grande { font-size: 1.4rem; margin: 0; }
+  .ficha p.info { flex: 1 1 14rem; font-size: .8rem; }
+  .painel { padding-top: 1.2rem; }
+  .numeros { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+  .numeros .n { flex-direction: column; gap: .15rem; align-items: flex-start; }
+  .numeros .num { font-size: 2.6rem; }
+  .numeros .rot { font-size: .78rem; max-width: none; }
+  .regua { height: 30px; }
+  .aviso { font-size: .9rem; padding: .7rem .9rem; margin-top: 1rem; }
+  .busca { padding-top: 1.4rem; }
+  h2 { font-size: 1.4rem; }
+  .campo input, .campo select { min-height: 52px; font-size: 1rem; border: 2px solid var(--tinta); padding: .4rem .7rem; background: #fff; }
+  body.contraste .campo input, body.contraste .campo select { background: #000; }
+  .filtros { gap: .8rem; }
+  .grupo { position: sticky; top: 0; background: var(--papel); z-index: 5; font-size: 1.25rem; margin-top: 1.4rem; padding-top: .5rem; }
+  .item { padding: .9rem .1rem; min-height: 64px; }
+  .item.impropria { padding-inline: .7rem; }
+  .item .praia { font-size: 1.05rem; }
+  .item .local { font-size: .9rem; }
+  .selo { font-size: .85rem; }
+  .selo.impropria { justify-self: start; margin-top: .3rem; }
+  .texto { padding: 1.5rem 0; }
+}
