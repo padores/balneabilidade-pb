@@ -13,13 +13,15 @@
     var b = dados.boletim;
     var imp = dados.pontos.filter(function (p) { return p.status === "impropria"; }).length;
     var prop = dados.pontos.length - imp;
-    $("info-boletim").textContent = "Relatório SUDEMA nº " + b.numero + " · coletas de " + fmtData(b.amostragem_inicio) +
-      " a " + fmtData(b.amostragem_fim) + " · próximo relatório previsto para " + fmtData(b.proximo_relatorio) + ".";
+    $("ficha-num").textContent = "nº " + b.numero;
+    $("info-boletim").textContent = "Coletas de " + fmtData(b.amostragem_inicio) + " a " + fmtData(b.amostragem_fim) +
+      ". Próximo relatório previsto para " + fmtData(b.proximo_relatorio) + ".";
     $("link-fonte").href = b.fonte_url;
     $("resumo").innerHTML =
-      '<div class="ok"><span class="num">' + prop + '</span><br>pontos próprios</div>' +
-      '<div class="ruim"><span class="num">' + imp + '</span><br>pontos impróprios</div>' +
-      '<div class="tot"><span class="num">' + dados.pontos.length + '</span><br>pontos neste relatório</div>';
+      '<div class="n ok"><span class="num">' + prop + '</span><span class="rot">pontos próprios</span></div>' +
+      '<div class="n ruim"><span class="num">' + imp + '</span><span class="rot">pontos impróprios</span></div>' +
+      '<div class="n"><span class="num">' + dados.pontos.length + '</span><span class="rot">pontos no relatório</span></div>';
+    $("regua").innerHTML = dados.pontos.map(function (p) { return '<i' + (p.status === "impropria" ? ' class="r"' : '') + '></i>'; }).join("");
 
     var hoje = new Date(); hoje.setHours(0, 0, 0, 0);
     var prox = new Date(b.proximo_relatorio + "T00:00:00");
@@ -61,13 +63,13 @@
     dados.ordem_municipios.forEach(function (m) {
       var doMun = filtrados.filter(function (p) { return p.municipio === m; });
       if (!doMun.length) return;
-      html += '<h2 class="grupo">' + esc(m) + '</h2>';
+      html += '<h3 class="grupo">' + esc(m) + ' <small>' + doMun.length + (doMun.length === 1 ? ' ponto' : ' pontos') + '</small></h3>';
       doMun.forEach(function (p) {
         var ok = p.status === "propria";
         html += '<article class="item ' + p.status + '"><div>' +
           '<p class="praia">' + esc(p.praia) + '</p>' +
           '<p class="local">Ponto de coleta: ' + esc(p.local) + '</p></div>' +
-          '<span class="selo ' + p.status + '">' + (ok ? "✔ Própria para banho" : "✖ Imprópria – evite o banho") + '</span></article>';
+          '<span class="selo ' + p.status + '">' + (ok ? "✔ Própria" : "✖ Imprópria – evite o banho") + '</span></article>';
       });
     });
     $("lista").innerHTML = html;
